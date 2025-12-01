@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoja de vida</title>
+    <style>
+        h2{ color:brown}
+    .title-img{ background-color: blue; }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1 style="color: chartreuse;"> Sobre Mi</h1>
+    <h2>Introdiccion</h2>
+    <p class="card">
+        Hola, mi nombre es <b> Moises.</b> Esta es una página web básica creada como parte del laboratorio HTML y Git. 
+        Aquí encontrarás informacion sobre mí, Mis pasatiempos, mis tareas pendientes y un formulario para contactarme. 
+    </p>
+
+    <h2>Perfil profesionales - Educativos</h2>
+    <p class="card">
+        Soy estudiante de ingenieria electronica con interes en el <u> desarrollo web y la programación.</u>
+        me gusta aprender nuevas tecnologias y contruir proyectos que me permitan mejorar mis habilidades.
+
+    </p>
+
+
+    <h2 class=".title-img">Mi fotografia - Mi imagen </h2>
+    <img src="/img/Imagen perfil.jpeg" width="200px" alt="Moises">  
+
+    <h2>Mis redes sociales</h2>
+    <a href="https://www.instagram.com/">Instagram</a> <br>
+    <a href="https://www.facebook.com/?locale=es_LA">Facebook</a>
+
+    <h2>Mis pasatiempo</h2>
+    <ol>
+        <li>jugar video Juegos</li>
+        <li>codificar</li>
+        <li>Dibujar</li>
+
+    </ol>
+
+    <h2>Mi deporte favorito</h2>
+    <ul>
+        <li>Futbol </li>
+        <li>ciclismo</li>
+        <li>VideoJuegos</li>
+    </ul>
+    <h2>horario</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>dia</th>
+                <th>actividad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Lunes</td>
+                <td>futbol</td>
+            </tr>
+            <tr>
+                <td>martes</td>
+                <td>tenis</td>
+            </tr>
+            <tr>
+                <td>miercoles</td>
+                <td>estudio</td>
+            </tr>
+            <tr>
+                <td>jueves</td>
+                <td>descanso</td>
+            </tr>
+            <tr>
+                <td>viernes</td>
+                <td>descanso</td>
+            </tr>
+        </tbody>
+
+    </table>
+    <h2>formulario</h2>
+    <form action=""> 
+        <input type="text" name="txtescriba" id="txnombre" placeholder="registra tu nombre" required><br><br>
+
+
+        <label for="txtemail">email:</label><br>
+        <input type="email" name="txtemail" id="txtemail" placeholder="email@domain.com" required> <br><br>
+
+        <label for="txtdescripcion">descripcion de solicitud:</label> <br>
+        <textarea name="txtdescripcion " id="txtdescripcion" required>describa su solicitud </textarea> <br><br>
+
+        <input type="button" value="enviar solicitud">
+    </form>
+    
+<a href="https://github.com/Moises0914/Hoja--vida.git">repositorio</a>
+
+</body>
+</html>
